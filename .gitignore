@@ -1,0 +1,16 @@
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# CAD/software backups
+~$*
+*.bak
+*.tmp
+*.log
+
+# Private/local review material
+_PRIVATE_REVIEW/
+_DELETE_REVIEW/
+_UNSORTED_REVIEW/
+
